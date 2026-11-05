@@ -35,9 +35,6 @@ for about 3 seconds while it calibrates.
     split_dataset.py      80/20 train-test split script
     docs/                 Project report
 
-## Dataset
-[Add dataset name and download link]
-
 ## Credits
 Based on https://github.com/SUY18ASH/driver-drowsiness-detection by
 Suyash Chouksey and Srajan Soni (MIT licensed). Our changes: hybrid EAR + CNN
